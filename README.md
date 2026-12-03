@@ -16,7 +16,7 @@ $$ |  $$ |$$$$$$$  |$$$$$$$  |\$$$$$$  /$$ |\$$$$$$  |  \$$$$  |      $$ |      
                                                                                                \______/                     
 </pre>
 
-# real-erm | Metwally
+# real-erm 
 
 Digital forensics CTF player.
 
@@ -41,7 +41,6 @@ I do what I need to, but I like DF pwn and modding.
 - CTFs 
 - Android modding <!-- a2VybmFsU1UgaXMgZ29hdGVk -->
 - Game modding (entry)
-- High-school
 
 ## Where I'm headed
 
@@ -55,7 +54,7 @@ I do what I need to, but I like DF pwn and modding.
 
 <!-- clean projects go here  -->
 
-**5th** place in **NileCTF** (online)
+**2nd** place in **NileCTF** (online)
 
 ## Blog
 
